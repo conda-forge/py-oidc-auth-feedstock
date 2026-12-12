@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2612.0.0"
+  version: "2612.1.0"
   build_number: 0
 
 recipe:
@@ -10,7 +10,7 @@ recipe:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/py-oidc-auth/py_oidc_auth-${{ version }}.tar.gz
-    sha256: f47a629d838f6069cb042ab9d77f909a2f9011118273543a7b319cafa1a20c4b
+    sha256: 3371b3ad40481321af5f2db68d3943b6b93d597f9468324e3666fa25c95b6c14
 
 build:
   number: ${{ build_number }}
